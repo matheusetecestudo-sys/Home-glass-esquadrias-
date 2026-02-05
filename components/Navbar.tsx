@@ -43,11 +43,11 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPage }) => {
             aria-label="Ir para a página inicial"
           >
             <div className={`w-10 h-10 md:w-12 md:h-12 rounded-2xl flex items-center justify-center text-white font-black text-lg transition-all duration-500 shadow-lg ${scrolled ? 'bg-brand-accent' : 'bg-brand-accent/90 group-hover:bg-brand-accent'}`}>
-              D
+              H
             </div>
             <div className="flex flex-col items-start leading-tight">
-              <span className="text-sm md:text-base font-black tracking-tighter text-slate-900 uppercase">Duno</span>
-              <span className="text-[8px] md:text-[9px] font-bold text-slate-900 uppercase tracking-widest">Vidraçaria Técnica</span>
+              <span className="text-sm md:text-base font-black tracking-tighter text-slate-900 uppercase">Home glass</span>
+              <span className="text-[8px] md:text-[9px] font-bold text-slate-900 uppercase tracking-widest">esquadrias</span>
             </div>
           </button>
 

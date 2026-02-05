@@ -1,10 +1,10 @@
 export const CLIENT_CONFIG = {
-  name: "Duno",
+  name: "Home glass esquadrias",
   city: "São Paulo e Região",
   neighborhoods: "Atendimento rápido em toda a cidade",
   whatsapp: "5511992876219",
   phoneDisplay: "(11) 99287-6219",
-  email: "duno.contato@gmail.com",
+  email: "homeglass.contato@gmail.com",
   address: "Atendimento em domicílio e Showroom",
   openingHours: "Segunda a Sábado: 09:00 às 18:00",
   message: "Olá! Gostaria de pedir um orçamento pelo WhatsApp."

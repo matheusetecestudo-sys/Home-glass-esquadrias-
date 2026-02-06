@@ -4,7 +4,7 @@
   --color-brand-primary: #1e40af;
   --color-brand-secondary: #000000;
   --color-brand-accent: #2563eb;
-  --color-brand-whatsapp: #25d366;
+  --color-brand-whatsapp: #2563eb;
   --color-brand-light: #eff6ff;
 
   --color-neutral-main: #000000;
@@ -16,7 +16,7 @@
 :root {
   --brand-primary: #2563eb;
   --brand-accent: #2563eb;
-  --brand-whatsapp: #25d366;
+  --brand-whatsapp: #2563eb;
   --glass-bg: rgba(255, 255, 255, 0.8);
   --glass-border: rgba(37, 99, 235, 0.1);
   --transition-main: 200ms cubic-bezier(0.16, 1, 0.3, 1);
